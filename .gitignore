@@ -1,0 +1,21 @@
+# Build output (the MSI is published as a GitHub Release, not committed)
+build/
+dist/
+*.exe
+*.msi
+*.pdb
+
+# Never commit secrets or local settings
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.*
+.claude/
+
+# OS / editor junk
+Thumbs.db
+desktop.ini
+.vs/
+.vscode/
